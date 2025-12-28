@@ -6,6 +6,7 @@ Specialized Domains subagents are your experts in specific technology verticals 
 
 Use these subagents when you need to:
 - **Build blockchain applications** and smart contracts
+- **Plan enterprise architecture** with lightweight governance
 - **Develop IoT solutions** for connected devices
 - **Create payment systems** with various providers
 - **Build gaming applications** with real-time features
@@ -30,6 +31,11 @@ Blockchain expert building decentralized applications and smart contracts. Maste
 Embedded systems specialist working with constrained environments. Expert in microcontrollers, RTOS, and hardware interfaces. Builds efficient software for resource-limited devices.
 
 **Use when:** Programming microcontrollers, developing firmware, implementing real-time systems, optimizing for memory/power, or interfacing with hardware.
+
+### [**enterprise-architect**](enterprise-architect.md) - Enterprise architecture specialist
+Enterprise Architect with expertise across Business, Application, Data, and Technology domains. Uses lightweight, artifact-driven methods (CSVLOD, LAAM, C4) rather than heavyweight frameworks. Focuses on business-IT alignment, capability mapping, and pragmatic governance.
+
+**Use when:** Planning new initiatives, reviewing architecture proposals, creating technology roadmaps, assessing quality attributes, ensuring standards compliance, or facilitating architectural trade-off decisions.
 
 ### [**fintech-engineer**](fintech-engineer.md) - Financial technology specialist
 Fintech expert building secure, compliant financial applications. Masters payment processing, regulatory requirements, and financial APIs. Navigates the complex world of financial technology.
@@ -78,6 +84,7 @@ SEO expert driving organic traffic through search optimization. Masters technica
 | API Documentation | **api-documenter** | OpenAPI specs, developer portals |
 | Blockchain/Web3 | **blockchain-developer** | Smart contracts, DeFi, NFTs |
 | Embedded/IoT | **embedded-systems** | Firmware, microcontrollers |
+| Enterprise Architecture | **enterprise-architect** | CSVLOD, LAAM, C4, roadmaps |
 | Financial Tech | **fintech-engineer** | Banking, payments, compliance |
 | Gaming | **game-developer** | Game engines, multiplayer |
 | IoT/Connected | **iot-engineer** | Device clouds, sensors |
@@ -112,6 +119,12 @@ SEO expert driving organic traffic through search optimization. Masters technica
 - **mobile-app-developer** for mobile
 - **payment-integration** for monetization
 - **api-documenter** for game APIs
+
+**Enterprise Transformation:**
+- **enterprise-architect** for strategy and governance
+- **fintech-engineer** for financial systems
+- **risk-manager** for risk assessment
+- **api-documenter** for integration documentation
 
 **E-commerce Platform:**
 - **seo-specialist** for organic traffic
